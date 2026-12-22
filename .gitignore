@@ -8,3 +8,6 @@ tree-sitter/
 # Personal data generated from notes
 org-roam.db
 .org-id-locations
+.cache
+
+**/#*#
